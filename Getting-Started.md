@@ -44,5 +44,5 @@ Here are some optional parameters.
                       :exec-fn    process
                       :exec-args  {:css       {:output-file "public/style/girouette.css"}
                                    :garden-fn acme.frontend.my-grammar/class-name->garden
-                                   :watch?    true}}
+                                   :watch?    true}}}
 ```
