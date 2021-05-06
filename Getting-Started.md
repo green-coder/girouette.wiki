@@ -35,7 +35,7 @@ Here are some optional parameters.
 * Change `:output-file` if you need the stylesheet in a different path.
 * `:garden-fn` is the function turns class names into CSS classes.  
     * You can define this in your own custom grammar.  
-        In the meantime, use the [default grammar](https://github.com/wildwestrom/girouette/blob/master/example/reagent-demo/src/acme/frontend/my_grammar.cljc) from the reagent example.
+        In the meantime, use the [default grammar](https://github.com/green-coder/girouette/blob/master/example/reagent-demo/src/acme/frontend/my_grammar.cljc) from the reagent example.
 * Finally, set `:watch?` to `true` so that your CSS can update as you edit your hiccup code.
 
 ```clojure
